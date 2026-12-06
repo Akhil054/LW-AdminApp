@@ -15,7 +15,7 @@ const LoginPage = () => (
       alt="Lead Wisdom Solutions"
       width={310}
       height={145}
-      priority
+      preload
       className="h-auto w-40"
     />
     <div className="w-full max-w-sm rounded-panel bg-white p-6 shadow-md sm:p-8">

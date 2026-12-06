@@ -72,7 +72,7 @@ export const BulletListField = ({
               onClick={() => remove(index)}
               disabled={items.length === 1}
               aria-label={`Remove ${label.toLowerCase()} ${itemName} ${index + 1}`}
-              className="inline-flex size-11 shrink-0 items-center justify-center rounded-input border border-border text-text-secondary hover:bg-surface-subtle hover:text-error disabled:cursor-not-allowed disabled:opacity-40"
+              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-surface-subtle text-text-secondary shadow-neu transition-shadow hover:text-error hover:shadow-neu-hover active:shadow-neu-inset disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none"
             >
               <Icon name="trash" size={18} />
             </button>

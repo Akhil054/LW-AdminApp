@@ -47,16 +47,21 @@ export const Sidebar = ({ open, onNavigate }: { open: boolean; onNavigate: () =>
               onClick={onNavigate}
               aria-current={isActive(item.href) ? 'page' : undefined}
               className={cn(
-                'flex min-h-11 items-center gap-3 rounded-input px-3 text-small font-semibold',
+                'flex min-h-11 items-center gap-3 rounded-full px-4 text-small font-semibold transition-colors',
                 isActive(item.href)
-                  ? 'bg-ink-line text-white'
-                  : 'text-text-on-dark-muted hover:bg-ink-soft hover:text-white'
+                  ? 'bg-primary text-white shadow-sm'
+                  : 'text-text-on-dark-muted hover:bg-primary/20 hover:text-white'
               )}
             >
               <Icon name={item.icon} size={18} />
               <span className="flex-1">{item.label}</span>
               {Boolean(item.unread) && (
-                <span className="rounded-full bg-primary px-2 py-0.5 text-xs text-white">
+                <span
+                  className={cn(
+                    'rounded-full px-2 py-0.5 text-xs font-bold',
+                    isActive(item.href) ? 'bg-white text-primary' : 'bg-primary text-white'
+                  )}
+                >
                   {item.unread}
                   <span className="sr-only"> unread</span>
                 </span>

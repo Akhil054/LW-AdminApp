@@ -6,13 +6,14 @@ export type ButtonVariant = 'primary' | 'secondary' | 'link';
 export type ButtonSize = 'sm' | 'md';
 
 const BASE_CLASS =
-  'inline-flex items-center justify-center gap-2 rounded-input font-semibold whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-200 ease-out disabled:cursor-not-allowed disabled:opacity-60';
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-200 ease-out disabled:cursor-not-allowed';
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  primary: 'bg-primary text-white shadow-sm hover:bg-primary-hover active:bg-primary-hover',
+  primary:
+    'bg-primary text-white shadow-neu-primary hover:shadow-neu-primary-hover active:bg-primary-hover active:shadow-neu-primary-inset disabled:opacity-60 disabled:shadow-none',
   secondary:
-    'border border-border bg-white text-text shadow-sm hover:border-border-strong hover:bg-surface-subtle',
-  link: 'px-0! text-primary underline-offset-4 hover:underline',
+    'bg-surface-subtle text-primary shadow-neu hover:text-primary-hover hover:shadow-neu-hover active:shadow-neu-inset disabled:text-text-muted disabled:shadow-neu-inset',
+  link: 'px-0! text-primary underline-offset-4 hover:underline disabled:text-text-secondary disabled:no-underline',
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {

@@ -17,18 +17,20 @@ export const Pagination = ({ page, pageSize, total, onPageChange }: PaginationPr
       </p>
       <div className="flex items-center gap-2">
         <Button
-          variant="secondary"
+          variant="primary"
+          className="disabled:opacity-100!"
           size="sm"
           disabled={page <= 1}
           onClick={() => onPageChange(page - 1)}
         >
           Previous
         </Button>
-        <span className="text-small text-text-secondary">
+        <span className="text-small font-medium text-text">
           Page {page} of {pages}
         </span>
         <Button
-          variant="secondary"
+          variant="primary"
+          className="disabled:opacity-100!"
           size="sm"
           disabled={page >= pages}
           onClick={() => onPageChange(page + 1)}

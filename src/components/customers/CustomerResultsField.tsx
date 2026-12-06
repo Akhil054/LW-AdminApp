@@ -57,7 +57,7 @@ export const CustomerResultsField = ({ id, items, error, onChange }: CustomerRes
                   onClick={() => remove(index)}
                   disabled={items.length === 1}
                   aria-label={`Remove result ${index + 1}`}
-                  className="absolute top-2 right-2 inline-flex size-11 items-center justify-center rounded-input border border-border text-text-secondary hover:bg-surface-subtle hover:text-error disabled:cursor-not-allowed disabled:opacity-40"
+                  className="absolute top-2 right-2 inline-flex size-11 items-center justify-center rounded-full bg-surface-subtle text-text-secondary shadow-neu transition-shadow hover:text-error hover:shadow-neu-hover active:shadow-neu-inset disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none"
                 >
                   <Icon name="trash" size={18} />
                 </button>

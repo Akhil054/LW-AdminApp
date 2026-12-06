@@ -69,7 +69,7 @@ export const LogoPicker = ({
           aria-invalid={Boolean(error)}
           aria-describedby={describedBy(id, HINT, error)}
           onChange={onChange}
-          className="block w-full text-small text-text-secondary file:mr-3 file:min-h-10 file:cursor-pointer file:rounded-input file:border file:border-border file:bg-white file:px-4 file:font-semibold file:text-text hover:file:bg-surface-subtle disabled:cursor-not-allowed disabled:opacity-60"
+          className="block w-full text-small text-text-secondary file:mr-3 file:min-h-10 file:cursor-pointer file:rounded-full file:border-0 file:bg-surface-subtle file:px-4 file:font-semibold file:text-primary file:shadow-neu file:transition-shadow hover:file:shadow-neu-hover active:file:shadow-neu-inset disabled:cursor-not-allowed disabled:opacity-60"
         />
         <p id={`${id}-hint`} className="mt-1.5 text-small text-text-secondary">
           {HINT}

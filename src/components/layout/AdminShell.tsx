@@ -50,7 +50,7 @@ export const AdminShell = ({ children }: { children: ReactNode }) => {
             aria-expanded={menuOpen}
             aria-controls="admin-nav"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-            className="inline-flex size-11 items-center justify-center rounded-input text-white lg:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-full text-white hover:bg-primary/20 lg:hidden"
           >
             <Icon name={menuOpen ? 'x' : 'menu'} />
           </button>

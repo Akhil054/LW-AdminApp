@@ -4,9 +4,8 @@
   --color-*: initial;
   --color-white: #ffffff;
   --color-black: #000000;
-  --color-primary: #4f46e5;
-  --color-primary-hover: #4338ca;
-  --color-secondary: #7c3aed;
+  --color-primary: #0071bd;
+  --color-primary-hover: #055989;  --color-secondary: #7c3aed;
   --color-accent: #06b6d4;
   --color-ink: #0b1120;
   --color-ink-soft: #111a2e;
@@ -18,7 +17,7 @@
   --color-text-on-dark-muted: #94a3b8;
   --color-surface: #ffffff;
   --color-surface-subtle: #f8fafc;
-  --color-surface-tint: #eef2ff;
+  --color-surface-tint: #e6f1f9;
   --color-border: #e2e8f0;
   --color-border-strong: #94a3b8;
   --color-success: #15803d;
@@ -27,8 +26,8 @@
   --color-error-bg: #fef2f2;
   --color-warning-bg: #fef3c7;
   --color-warning-text: #92400e;
-  --color-focus: #6366f1;
-  --color-focus-dark: #a5b4fc;
+  --color-focus: #0071bd;
+  --color-focus-dark: #7cc0ec;
 
   --font-heading: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -60,6 +59,20 @@
   --shadow-md: 0 8px 24px -8px rgb(15 23 42 / 0.12);
   --shadow-glow: 0 0 80px rgb(124 58 237 / 0.25);
 
+  /* Neumorphic button depth: light from the top-left, shade to the bottom-right. */
+  --shadow-neu: 5px 5px 10px rgb(148 163 184 / 0.45), -5px -5px 10px rgb(255 255 255 / 0.95);
+  --shadow-neu-hover: 7px 7px 14px rgb(148 163 184 / 0.5), -7px -7px 14px rgb(255 255 255 / 1);
+  --shadow-neu-inset:
+    inset 4px 4px 8px rgb(148 163 184 / 0.5), inset -4px -4px 8px rgb(255 255 255 / 0.95);
+  --shadow-neu-primary:
+    5px 5px 10px rgb(148 163 184 / 0.55), -5px -5px 10px rgb(255 255 255 / 0.95),
+    inset 2px 2px 3px rgb(255 255 255 / 0.25), inset -2px -2px 4px rgb(3 50 85 / 0.3);
+  --shadow-neu-primary-hover:
+    7px 7px 14px rgb(148 163 184 / 0.6), -7px -7px 14px rgb(255 255 255 / 1),
+    inset 2px 2px 3px rgb(255 255 255 / 0.25), inset -2px -2px 4px rgb(3 50 85 / 0.3);
+  --shadow-neu-primary-inset:
+    inset 4px 4px 8px rgb(3 50 85 / 0.55), inset -3px -3px 6px rgb(255 255 255 / 0.2);
+
   --breakpoint-xs: 22.5rem;
   --container-site: 75rem;
 
@@ -74,6 +87,20 @@
   line-height: 1.4;
   text-transform: uppercase;
   letter-spacing: var(--tracking-eyebrow);
+}
+
+/*
+ * Form selects: replace the native arrow (which hugs the edge) with a chevron inset to
+ * the same right padding as the date-picker icon. Unlayered so it wins over px-* utilities;
+ * selects that draw their own icon opt out with `appearance-none`.
+ */
+select:not([multiple]):not(.appearance-none) {
+  appearance: none;
+  padding-right: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.875rem center;
+  background-size: 1.125rem;
 }
 
 @layer base {
